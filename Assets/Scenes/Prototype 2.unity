@@ -614,6 +614,32 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &815133929 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4404912283916996779, guid: c0ac19f67dbc8473b8cdd2d374c2e12e, type: 3}
+  m_PrefabInstance: {fileID: 2060503379837671421}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &815133934
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815133929}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.23936218, y: 0.5220825, z: 0.4190543}
+  m_Center: {x: -0.017538667, y: 0.20648849, z: 0.07663913}
 --- !u!1 &992285705
 GameObject:
   m_ObjectHideFlags: 0
@@ -901,10 +927,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Animal_Moose_01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6753640810299704960, guid: c0ac19f67dbc8473b8cdd2d374c2e12e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4404912283916996779, guid: c0ac19f67dbc8473b8cdd2d374c2e12e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 815133934}
   m_SourcePrefab: {fileID: 100100000, guid: c0ac19f67dbc8473b8cdd2d374c2e12e, type: 3}
 --- !u!1001 &2686332503818234052
 PrefabInstance:
@@ -981,7 +1011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9172704896674929650, guid: 97c31e2d81d8e404e8e1a8ae02d3a7af, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9172704896674929650, guid: 97c31e2d81d8e404e8e1a8ae02d3a7af, type: 3}
       propertyPath: m_LocalPosition.z
